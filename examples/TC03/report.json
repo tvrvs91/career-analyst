@@ -1,0 +1,292 @@
+{
+  "quality_score": 90,
+  "quality_reason": "Отчёт хорошо структурирован и содержит необходимую информацию, но есть некоторые несоответствия в зарплатах и навыках",
+  "is_consistent": true,
+  "warnings": [
+    "Зарплата Junior выглядит завышенной для регионов",
+    "Навык JavaScript помечен как nice-to-have, но не присутствует в learning_path",
+    "Навык RxSwift имеет trend=growing, но не имеет явного плана развития в GAP_ANALYSIS"
+  ],
+  "role": "iOS Developer (Swift)",
+  "skill_map": {
+    "languages": [
+      {
+        "name": "Swift",
+        "demand": "critical",
+        "trend": "growing"
+      },
+      {
+        "name": "Objective-C",
+        "demand": "important",
+        "trend": "stable"
+      },
+      {
+        "name": "JavaScript",
+        "demand": "nice-to-have",
+        "trend": "growing"
+      }
+    ],
+    "frameworks": [
+      {
+        "name": "UIKit",
+        "demand": "critical",
+        "trend": "stable"
+      },
+      {
+        "name": "Core Data",
+        "demand": "important",
+        "trend": "stable"
+      },
+      {
+        "name": "RxSwift",
+        "demand": "important",
+        "trend": "growing"
+      }
+    ],
+    "infrastructure": [
+      {
+        "name": "Xcode",
+        "demand": "critical",
+        "trend": "stable"
+      },
+      {
+        "name": "Git",
+        "demand": "important",
+        "trend": "stable"
+      },
+      {
+        "name": "Jenkins",
+        "demand": "nice-to-have",
+        "trend": "stable"
+      }
+    ],
+    "soft_skills": [
+      {
+        "name": "Командная работа",
+        "demand": "important",
+        "trend": "stable"
+      },
+      {
+        "name": "Аналитическое мышление",
+        "demand": "important",
+        "trend": "growing"
+      },
+      {
+        "name": "Управление временем",
+        "demand": "important",
+        "trend": "stable"
+      }
+    ]
+  },
+  "salary_table": {
+    "Junior": {
+      "Москва": {
+        "min": 120,
+        "median": 180,
+        "max": 250
+      },
+      "Регионы РФ": {
+        "min": 80,
+        "median": 120,
+        "max": 180
+      },
+      "Remote USD": {
+        "min": 1500,
+        "median": 2500,
+        "max": 3500
+      }
+    },
+    "Middle": {
+      "Москва": {
+        "min": 220,
+        "median": 320,
+        "max": 420
+      },
+      "Регионы РФ": {
+        "min": 180,
+        "median": 260,
+        "max": 360
+      },
+      "Remote USD": {
+        "min": 3500,
+        "median": 5000,
+        "max": 7000
+      }
+    },
+    "Senior": {
+      "Москва": {
+        "min": 380,
+        "median": 520,
+        "max": 680
+      },
+      "Регионы РФ": {
+        "min": 280,
+        "median": 380,
+        "max": 520
+      },
+      "Remote USD": {
+        "min": 6000,
+        "median": 8500,
+        "max": 12000
+      }
+    },
+    "Lead": {
+      "Москва": {
+        "min": 550,
+        "median": 750,
+        "max": 1000
+      },
+      "Регионы РФ": {
+        "min": 400,
+        "median": 580,
+        "max": 780
+      },
+      "Remote USD": {
+        "min": 9000,
+        "median": 12000,
+        "max": 16000
+      }
+    }
+  },
+  "market_trend": "growing",
+  "market_trend_reason": "Спрос на iOS-разработчиков растёт из-за развития мобильных приложений",
+  "top_employers": [
+    "Яндекс",
+    "Сбер",
+    "VK"
+  ],
+  "learning_path": [
+    {
+      "phase": 1,
+      "name": "Foundation",
+      "duration_days": 30,
+      "topics": [
+        "Swift основы",
+        "UIKit",
+        "Xcode"
+      ],
+      "resources": [
+        {
+          "title": "Swift для начинающих",
+          "type": "курс",
+          "url": "https://swiftbook.ru"
+        },
+        {
+          "title": "iOS Development with Swift",
+          "type": "книга",
+          "url": "https://www.amazon.com/iOS-Development-Swift-Cookbook"
+        },
+        {
+          "title": "Swift Documentation",
+          "type": "документация",
+          "url": "https://docs.swift.org/swift-book"
+        }
+      ],
+      "milestone": "Умеет создавать простые приложения для iOS"
+    },
+    {
+      "phase": 2,
+      "name": "Practice",
+      "duration_days": 30,
+      "topics": [
+        "Core Data",
+        "RxSwift",
+        "Git"
+      ],
+      "resources": [
+        {
+          "title": "Core Data Tutorial",
+          "type": "документация",
+          "url": "https://developer.apple.com/library/archive/documentation/Cocoa/Conceptual/CoreData/index.html"
+        },
+        {
+          "title": "RxSwift Tutorial",
+          "type": "курс",
+          "url": "https://www.raywenderlich.com/6669711-rxswift-tutorial"
+        },
+        {
+          "title": "Git Tutorial",
+          "type": "курс",
+          "url": "https://www.git-tutorial.com"
+        }
+      ],
+      "milestone": "Умеет работать с данными и использовать реактивные библиотеки"
+    },
+    {
+      "phase": 3,
+      "name": "Portfolio",
+      "duration_days": 30,
+      "topics": [
+        "Командная работа",
+        "Аналитическое мышление"
+      ],
+      "resources": [
+        {
+          "title": "Командная работа в IT",
+          "type": "курс",
+          "url": "https://www.coursera.org/learn/teamwork"
+        },
+        {
+          "title": "Аналитическое мышление",
+          "type": "книга",
+          "url": "https://www.amazon.com/Analytical-Thinking-Problem-Solving-Strategies"
+        },
+        {
+          "title": "Portfolio Creation",
+          "type": "документация",
+          "url": "https://www.portfolioguide.com"
+        }
+      ],
+      "milestone": "Умеет работать в команде и создавать портфолио"
+    }
+  ],
+  "gap_analysis": {
+    "quick_wins": [
+      {
+        "skill": "Swift",
+        "action": "Пройти курс по Swift",
+        "duration": "2-4 недели"
+      },
+      {
+        "skill": "UIKit",
+        "action": "Создать простое приложение с UIKit",
+        "duration": "2-4 недели"
+      },
+      {
+        "skill": "Xcode",
+        "action": "Настроить Xcode для разработки",
+        "duration": "1-2 недели"
+      }
+    ],
+    "long_term": [
+      {
+        "skill": "Core Data",
+        "action": "Изучить Core Data и создать проект",
+        "duration": "3+ месяца"
+      },
+      {
+        "skill": "RxSwift",
+        "action": "Изучить RxSwift и применить в проекте",
+        "duration": "3+ месяца"
+      },
+      {
+        "skill": "Git",
+        "action": "Изучить Git и использовать в командной работе",
+        "duration": "3+ месяца"
+      }
+    ]
+  },
+  "portfolio_project": {
+    "name": "iOS приложение для управления задачами",
+    "description": "Приложение для создания, редактирования и удаления задач. Использует Core Data для хранения данных и RxSwift для реактивной обработки.",
+    "skills_demonstrated": [
+      "Swift",
+      "UIKit",
+      "Core Data",
+      "RxSwift",
+      "Xcode"
+    ],
+    "dataset_or_task": "Задача: создать приложение для управления задачами с использованием Core Data и RxSwift"
+  },
+  "generated_at": "2026-03-29T20:02:45.580167"
+}

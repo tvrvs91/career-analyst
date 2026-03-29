@@ -1,5 +1,5 @@
 .env
 __pycache__/
 *.pyc
-report.json
-report.md
+/report.json
+/report.md

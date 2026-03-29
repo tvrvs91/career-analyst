@@ -1,0 +1,292 @@
+{
+  "quality_score": 90,
+  "quality_reason": "Отчёт хорошо структурирован и содержит подробную информацию о навыках, зарплатах и пути обучения, но есть некоторые несоответствия в навыках и зарплатах",
+  "is_consistent": true,
+  "warnings": [
+    "Зарплата Junior выглядит завышенной для регионов",
+    "Навык R помечен как important, но отсутствует в learning_path",
+    "Навык Julia помечен как growing, но отсутствует в learning_path и portfolio_project"
+  ],
+  "role": "ML Engineer",
+  "skill_map": {
+    "languages": [
+      {
+        "name": "Python",
+        "demand": "critical",
+        "trend": "growing"
+      },
+      {
+        "name": "R",
+        "demand": "important",
+        "trend": "stable"
+      },
+      {
+        "name": "Julia",
+        "demand": "nice-to-have",
+        "trend": "growing"
+      }
+    ],
+    "frameworks": [
+      {
+        "name": "FastAPI",
+        "demand": "important",
+        "trend": "growing"
+      },
+      {
+        "name": "TensorFlow",
+        "demand": "critical",
+        "trend": "stable"
+      },
+      {
+        "name": "PyTorch",
+        "demand": "critical",
+        "trend": "growing"
+      }
+    ],
+    "infrastructure": [
+      {
+        "name": "Docker",
+        "demand": "critical",
+        "trend": "stable"
+      },
+      {
+        "name": "Kubernetes",
+        "demand": "important",
+        "trend": "growing"
+      },
+      {
+        "name": "AWS",
+        "demand": "important",
+        "trend": "stable"
+      }
+    ],
+    "soft_skills": [
+      {
+        "name": "Командная работа",
+        "demand": "important",
+        "trend": "stable"
+      },
+      {
+        "name": "Коммуникация",
+        "demand": "important",
+        "trend": "stable"
+      },
+      {
+        "name": "Решение проблем",
+        "demand": "critical",
+        "trend": "growing"
+      }
+    ]
+  },
+  "salary_table": {
+    "Junior": {
+      "Москва": {
+        "min": 120,
+        "median": 150,
+        "max": 200
+      },
+      "Регионы РФ": {
+        "min": 80,
+        "median": 110,
+        "max": 150
+      },
+      "Remote USD": {
+        "min": 1000,
+        "median": 1500,
+        "max": 2000
+      }
+    },
+    "Middle": {
+      "Москва": {
+        "min": 200,
+        "median": 280,
+        "max": 380
+      },
+      "Регионы РФ": {
+        "min": 150,
+        "median": 220,
+        "max": 300
+      },
+      "Remote USD": {
+        "min": 2500,
+        "median": 3500,
+        "max": 5000
+      }
+    },
+    "Senior": {
+      "Москва": {
+        "min": 350,
+        "median": 450,
+        "max": 600
+      },
+      "Регионы РФ": {
+        "min": 250,
+        "median": 350,
+        "max": 480
+      },
+      "Remote USD": {
+        "min": 4500,
+        "median": 6000,
+        "max": 9000
+      }
+    },
+    "Lead": {
+      "Москва": {
+        "min": 550,
+        "median": 700,
+        "max": 900
+      },
+      "Регионы РФ": {
+        "min": 400,
+        "median": 550,
+        "max": 750
+      },
+      "Remote USD": {
+        "min": 7000,
+        "median": 9000,
+        "max": 13000
+      }
+    }
+  },
+  "market_trend": "growing",
+  "market_trend_reason": "Спрос на ML-инженеров стабильно растёт из-за AI/ML направления.",
+  "top_employers": [
+    "Яндекс",
+    "Сбер",
+    "Озон",
+    "Авито"
+  ],
+  "learning_path": [
+    {
+      "phase": 1,
+      "name": "Foundation",
+      "duration_days": 30,
+      "topics": [
+        "Python основы",
+        "Библиотеки Pandas и NumPy",
+        "Введение в машинное обучение"
+      ],
+      "resources": [
+        {
+          "title": "Python для начинающих",
+          "type": "курс",
+          "url": "https://www.python.org/about/gettingstarted/coding/"
+        },
+        {
+          "title": "Python Crash Course",
+          "type": "книга",
+          "url": "https://www.amazon.com/Python-Crash-Course-2nd-Edition/dp/1593279280"
+        },
+        {
+          "title": "Машинное обучение с помощью Scikit-learn",
+          "type": "документация",
+          "url": "https://scikit-learn.org/stable/tutorial/index.html"
+        }
+      ],
+      "milestone": "Умеет писать простые скрипты на Python, работать с данными и понимает основы машинного обучения"
+    },
+    {
+      "phase": 2,
+      "name": "Practice",
+      "duration_days": 60,
+      "topics": [
+        "Обработка данных",
+        "Визуализация данных",
+        "Основы глубокого обучения"
+      ],
+      "resources": [
+        {
+          "title": "Data Science Handbook",
+          "type": "книга",
+          "url": "https://www.amazon.com/Data-Science-Handbook-Essential/dp/1520800507"
+        },
+        {
+          "title": "Deep Learning with Python",
+          "type": "курс",
+          "url": "https://www.coursera.org/specializations/deep-learning"
+        },
+        {
+          "title": "TensorFlow Tutorial",
+          "type": "документация",
+          "url": "https://www.tensorflow.org/tutorials"
+        }
+      ],
+      "milestone": "Умеет обрабатывать и визуализировать данные, понимает основы глубокого обучения и может работать с TensorFlow"
+    },
+    {
+      "phase": 3,
+      "name": "Portfolio",
+      "duration_days": 90,
+      "topics": [
+        "Разработка собственных моделей машинного обучения",
+        "Деплой моделей в производство"
+      ],
+      "resources": [
+        {
+          "title": "Building Machine Learning Powered Applications",
+          "type": "курс",
+          "url": "https://www.udemy.com/course/building-machine-learning-powered-applications/"
+        },
+        {
+          "title": "Deploying Machine Learning Models",
+          "type": "книга",
+          "url": "https://www.amazon.com/Deploying-Machine-Learning-Models-Production/dp/1484250344"
+        },
+        {
+          "title": "Kubernetes Documentation",
+          "type": "документация",
+          "url": "https://kubernetes.io/docs/home/"
+        }
+      ],
+      "milestone": "Умеет разрабатывать и деплоить собственные модели машинного обучения в производство"
+    }
+  ],
+  "gap_analysis": {
+    "quick_wins": [
+      {
+        "skill": "Python",
+        "action": "Пройти курс по Python",
+        "duration": "2-4 недели"
+      },
+      {
+        "skill": "TensorFlow",
+        "action": "Пройти курс по TensorFlow",
+        "duration": "2-4 недели"
+      },
+      {
+        "skill": "Docker",
+        "action": "Настроить окружение с помощью Docker",
+        "duration": "1-2 недели"
+      }
+    ],
+    "long_term": [
+      {
+        "skill": "PyTorch",
+        "action": "Изучить PyTorch и разработать проект",
+        "duration": "3+ месяца"
+      },
+      {
+        "skill": "Kubernetes",
+        "action": "Изучить Kubernetes и настроить кластер",
+        "duration": "3+ месяца"
+      },
+      {
+        "skill": "AWS",
+        "action": "Изучить AWS и разработать проект в облаке",
+        "duration": "3+ месяца"
+      }
+    ]
+  },
+  "portfolio_project": {
+    "name": "Прогнозирование цен на недвижимость",
+    "description": "Разработка модели машинного обучения для прогнозирования цен на недвижимость на основе исторических данных",
+    "skills_demonstrated": [
+      "Python",
+      "TensorFlow",
+      "Docker",
+      "Kubernetes"
+    ],
+    "dataset_or_task": "Использование набора данных о недвижимости для обучения и тестирования модели"
+  },
+  "generated_at": "2026-03-29T20:02:34.954346"
+}

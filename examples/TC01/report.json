@@ -1,0 +1,266 @@
+{
+  "quality_score": 85,
+  "quality_reason": "Отчет содержит полную информацию о навыках, зарплатах и пути обучения, но имеются некоторые несоответствия",
+  "is_consistent": true,
+  "warnings": [
+    "Навык Flask помечен как declining, но присутствует в skill_map, но не в learning_path",
+    "Зарплата Junior выглядит завышенной для регионов",
+    "В portfolio_project отсутствуют навыки из skill_map, такие как Docker и Kubernetes"
+  ],
+  "role": "Backend Python Developer",
+  "skill_map": {
+    "languages": [
+      {
+        "name": "Python",
+        "demand": "critical",
+        "trend": "growing"
+      },
+      {
+        "name": "JavaScript",
+        "demand": "important",
+        "trend": "stable"
+      },
+      {
+        "name": "SQL",
+        "demand": "important",
+        "trend": "stable"
+      }
+    ],
+    "frameworks": [
+      {
+        "name": "FastAPI",
+        "demand": "important",
+        "trend": "growing"
+      },
+      {
+        "name": "Django",
+        "demand": "critical",
+        "trend": "stable"
+      },
+      {
+        "name": "Flask",
+        "demand": "nice-to-have",
+        "trend": "declining"
+      }
+    ],
+    "infrastructure": [
+      {
+        "name": "Docker",
+        "demand": "critical",
+        "trend": "stable"
+      },
+      {
+        "name": "Kubernetes",
+        "demand": "important",
+        "trend": "growing"
+      },
+      {
+        "name": "AWS",
+        "demand": "important",
+        "trend": "stable"
+      }
+    ],
+    "soft_skills": [
+      {
+        "name": "Командная работа",
+        "demand": "important",
+        "trend": "stable"
+      },
+      {
+        "name": "Решение проблем",
+        "demand": "critical",
+        "trend": "stable"
+      },
+      {
+        "name": "Управление временем",
+        "demand": "important",
+        "trend": "stable"
+      }
+    ]
+  },
+  "salary_table": {
+    "Junior": {
+      "Москва": {
+        "min": 120,
+        "median": 150,
+        "max": 200
+      },
+      "Регионы РФ": {
+        "min": 80,
+        "median": 110,
+        "max": 150
+      },
+      "Remote USD": {
+        "min": 1000,
+        "median": 1500,
+        "max": 2000
+      }
+    },
+    "Middle": {
+      "Москва": {
+        "min": 200,
+        "median": 280,
+        "max": 380
+      },
+      "Регионы РФ": {
+        "min": 150,
+        "median": 220,
+        "max": 300
+      },
+      "Remote USD": {
+        "min": 2500,
+        "median": 3500,
+        "max": 5000
+      }
+    },
+    "Senior": {
+      "Москва": {
+        "min": 350,
+        "median": 450,
+        "max": 600
+      },
+      "Регионы РФ": {
+        "min": 250,
+        "median": 350,
+        "max": 500
+      },
+      "Remote USD": {
+        "min": 4500,
+        "median": 6000,
+        "max": 9000
+      }
+    },
+    "Lead": {
+      "Москва": {
+        "min": 550,
+        "median": 700,
+        "max": 900
+      },
+      "Регионы РФ": {
+        "min": 400,
+        "median": 550,
+        "max": 750
+      },
+      "Remote USD": {
+        "min": 7000,
+        "median": 9000,
+        "max": 13000
+      }
+    }
+  },
+  "market_trend": "growing",
+  "market_trend_reason": "Спрос на Python-разработчиков стабильно растёт из-за AI/ML направления.",
+  "top_employers": [
+    "Яндекс",
+    "Сбер",
+    "VK",
+    "Озон"
+  ],
+  "learning_path": [
+    {
+      "phase": 1,
+      "name": "Foundation",
+      "duration_days": 30,
+      "topics": [
+        "Python основы",
+        "Базы данных",
+        "Введение в веб-разработку"
+      ],
+      "resources": [
+        {
+          "title": "Python для начинающих",
+          "type": "курс",
+          "url": "https://www.python.org/about/gettingstarted/coding/"
+        },
+        {
+          "title": "Введение в веб-разработку",
+          "type": "книга",
+          "url": "https://www.oreilly.com/library/view/learning-web-design/9781449337517/"
+        }
+      ],
+      "milestone": "Понимание основ Python и базовых концепций веб-разработки"
+    },
+    {
+      "phase": 2,
+      "name": "Practice",
+      "duration_days": 30,
+      "topics": [
+        "FastAPI и Django",
+        "Работа с Docker и Kubernetes",
+        "Управление базами данных"
+      ],
+      "resources": [
+        {
+          "title": "FastAPI документация",
+          "type": "документация",
+          "url": "https://fastapi.tiangolo.com/"
+        },
+        {
+          "title": "Django для начинающих",
+          "type": "курс",
+          "url": "https://docs.djangoproject.com/en/4.1/intro/tutorial01/"
+        }
+      ],
+      "milestone": "Умение работать с популярными фреймворками и инструментами"
+    },
+    {
+      "phase": 3,
+      "name": "Portfolio",
+      "duration_days": 30,
+      "topics": [
+        "Создание полноценного проекта",
+        "Развертывание на AWS"
+      ],
+      "resources": [
+        {
+          "title": "Проектирование приложений",
+          "type": "курс",
+          "url": "https://www.coursera.org/specializations/software-design"
+        },
+        {
+          "title": "Развертывание на AWS",
+          "type": "книга",
+          "url": "https://www.packtpub.com/product/deploying-on-aws/9781801818836"
+        }
+      ],
+      "milestone": "Создание полноценного проекта и его развертывание"
+    }
+  ],
+  "gap_analysis": {
+    "quick_wins": [
+      {
+        "skill": "Python",
+        "action": "Изучить основы Python",
+        "duration": "2-4 недели"
+      },
+      {
+        "skill": "FastAPI",
+        "action": "Изучить основы FastAPI",
+        "duration": "2-4 недели"
+      }
+    ],
+    "long_term": [
+      {
+        "skill": "Django",
+        "action": "Изучить Django и создать проект",
+        "duration": "3+ месяца"
+      },
+      {
+        "skill": "Kubernetes",
+        "action": "Изучить Kubernetes и развернуть проект",
+        "duration": "3+ месяца"
+      }
+    ]
+  },
+  "portfolio_project": {
+    "name": "Социальная сеть",
+    "description": "Создание социальной сети с использованием Python, FastAPI, PostgreSQL и Docker",
+    "skills_demonstrated": [
+      "Python",
+      "FastAPI",
+      "PostgreSQL"
+    ],
+    "dataset_or_task": "Создание базы данных пользователей и реализация функций подписки и обмена сообщениями"
+  },
+  "generated_at": "2026-03-29T20:02:19.926228"
+}
